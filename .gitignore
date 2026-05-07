@@ -1,0 +1,23 @@
+# --- Environment & Secrets ---
+# Never upload your real .env file 
+.env
+
+# --- Python Environment ---
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Database ---
+# Exclude local SQLite databases so others can start fresh 
+db/*.db
+
+# --- Generated Reports & Data ---
+# If you want to keep reports private
+reports/*.csv
+data/*.json
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+.DS_Store
